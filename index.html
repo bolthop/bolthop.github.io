@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoltHop | High-Speed URL Shortener</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M13 0L1 11h7L3 24l11-13H7l6-11z' fill='url(%23g)'/%3E%3C/svg%3E">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo">
+                <span class="logo-text">BoltHop</span>
+            </div>
+            <div class="system-badge">
+                <span class="status-dot"></span>
+                <span>Edge Network Active</span>
+            </div>
+        </header>
+
+        <main class="app-main">
+            <section class="hero-section">
+                <h1>Turbo URL Redirection</h1>
+                <p>Instantly compress long URLs via distributed in-memory cache architecture.</p>
+            </section>
+
+            <section class="shortener-section">
+                <form id="shortener-form" class="shortener-form">
+                    <div class="input-group">
+                        <input type="url" id="long-url" placeholder="Paste a destination URL (e.g., https://example.com/deep/path)" required autocomplete="off">
+                        <button type="submit" id="submit-btn">Hop</button>
+                    </div>
+                </form>
+
+                <div id="result-card" class="result-card hidden">
+                    <div class="result-header">
+                        <span class="result-title">Generated Short Link</span>
+                        <span class="metric-badge" id="generation-speed">0.4ms</span>
+                    </div>
+                    <div class="result-body">
+                        <input type="text" id="short-url-output" readonly>
+                        <button id="copy-btn">Copy</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>&copy; 2026 BoltHop Architecture. Powered by In-Memory KV Resolution.</p>
+            <p>-By Qualiwar</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
